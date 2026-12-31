@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Sourajeet Raha 👋
 
-<!--
-**Sourajeet54/Sourajeet54** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | AI & Full-Stack Development
 
-Here are some ideas to get you started:
+I enjoy building practical software applications using Python, React, backend technologies, and Generative AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Currently building **LeadFlow AI – Intelligent CRM Automation System**
+- 🤖 Interested in Generative AI, LLM applications, and intelligent automation
+- 💻 Working with Python, C++, JavaScript, React, FastAPI, and SQL
+- 📊 Exploring data analytics and machine learning
+- 🎯 Focused on building real-world projects and improving problem-solving skills
+
+### Tech Stack
+
+**Languages:** Python, C++, JavaScript, SQL
+
+**Frontend:** React, HTML, CSS, Tailwind CSS
+
+**Backend:** FastAPI, Node.js, Express
+
+**Database:** PostgreSQL, MongoDB
+
+**AI & Data:** Groq API, Gemini API, TensorFlow, Pandas, NumPy
+
+**Tools:** Git, GitHub, Postman, VS Code
+
+### Featured Project
+
+🚀 **[LeadFlow AI](https://github.com/Sourajeet54/LeadFlow-AI)**
+
+An AI-powered CRM platform featuring automated lead qualification, scoring, prioritization, PostgreSQL integration, and n8n email notifications.
+
+### Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/sourajeet-raha-40a589278/)
+- [GitHub](https://github.com/Sourajeet54)
+- [LeetCode](https://leetcode.com/u/sourajeetraha7/)
+
+---
+
+⭐ Thanks for visiting my profile!
